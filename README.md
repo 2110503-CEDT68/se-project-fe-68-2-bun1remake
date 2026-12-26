@@ -11,7 +11,7 @@
 
 ## Notes
 
- - the software engineering peoject ended on the commit f3aa69796691f8dde0f47a91855b6933eb12dcfe(TODO: add links) , please look at the upsteam(se-project repo org link TODO: add link)
+ - the software engineering peoject ended on the commit [f3aa69796691f8dde0f47a91855b6933eb12dcfe](https://github.com/2110503-CEDT68/se-project-fe-68-2-bun1remake/commit/f869c090d2a84685e341682f45de703eb6de75de) , please look at the [upsteam](https://github.com/2110503-CEDT68/se-project-fe-68-2-bun1remake)
  - the further commits from this repo is to make further possible optimizations only , no new features will be added (i am not unemployed sorry about that)
  ## note to self 
 
